@@ -1,0 +1,8 @@
+{
+  "name": "Fortune Furniture",
+  "description": "Comfort Meets Affordability — Modern, welcoming furniture crafted for Kenyan homes and offices.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

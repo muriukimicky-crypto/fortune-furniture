@@ -1,0 +1,999 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fortune Furniture — Comfort Meets Affordability</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'aurora-blue': '#3B82F6',
+        'aurora-purple': '#8B5CF6',
+        'aurora-pink': '#EC4899',
+        'aurora-cyan': '#06B6D4',
+        'star-gold': '#F59E0B',
+        'discount-bg': '#BA0060',
+        'on-discount-bg': '#FFFFFF',
+        'light-primary': '#2A14B4',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#4338CA',
+        'light-on-primary-container': '#C1BEFF',
+        'light-secondary': '#006780',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#76DCFF',
+        'light-on-secondary-container': '#006077',
+        'light-tertiary': '#78003C',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#A20053',
+        'light-on-tertiary-container': '#FFAEC5',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F8F9FF',
+        'light-on-background': '#0B1C30',
+        'light-surface': '#F8F9FF',
+        'light-surface-dim': '#CBDBF5',
+        'light-surface-bright': '#F8F9FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#EFF4FF',
+        'light-surface-container': '#E5EEFF',
+        'light-surface-container-high': '#DCE9FF',
+        'light-surface-container-highest': '#D3E4FE',
+        'light-on-surface': '#0B1C30',
+        'light-surface-variant': '#E4E0F3',
+        'light-on-surface-variant': '#464554',
+        'light-outline': '#777586',
+        'light-outline-variant': '#C7C4D7',
+        'light-inverse-surface': '#213145',
+        'light-inverse-on-surface': '#EAF1FF',
+        'light-inverse-primary': '#C3C0FF',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#C3C0FF',
+        'dark-on-primary': '#1F00A4',
+        'dark-primary-container': '#4338CA',
+        'dark-on-primary-container': '#C1BEFF',
+        'dark-secondary': '#6CD3F7',
+        'dark-on-secondary': '#003543',
+        'dark-secondary-container': '#269DBE',
+        'dark-on-secondary-container': '#001F29',
+        'dark-tertiary': '#FFB1C7',
+        'dark-on-tertiary': '#650031',
+        'dark-tertiary-container': '#A20053',
+        'dark-on-tertiary-container': '#FFAEC5',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#031427',
+        'dark-on-background': '#D3E4FE',
+        'dark-surface': '#031427',
+        'dark-surface-dim': '#031427',
+        'dark-surface-bright': '#2A3A4F',
+        'dark-surface-container-lowest': '#000F21',
+        'dark-surface-container-low': '#0B1C30',
+        'dark-surface-container': '#102034',
+        'dark-surface-container-high': '#1B2B3F',
+        'dark-surface-container-highest': '#26364A',
+        'dark-on-surface': '#D3E4FE',
+        'dark-surface-variant': '#464554',
+        'dark-on-surface-variant': '#C7C4D7',
+        'dark-outline': '#918FA0',
+        'dark-outline-variant': '#464554',
+        'dark-inverse-surface': '#D3E4FE',
+        'dark-inverse-on-surface': '#213145',
+        'dark-inverse-primary': '#5148D7',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Raleway"', 'sans-serif'],
+        'body': ['"Raleway"', 'sans-serif'],
+        'label': ['"Raleway"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-xl': ['64px', { lineHeight: '70px', letterSpacing: '-1.5px', fontWeight: '700' }],
+        'display-xl-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '23px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '19px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'card-hover': '240ms',
+        'surface-enter': '300ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'card-hover': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'card-hover': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&amp;family=Raleway:wght@400;500;600;700&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    html {
+      scroll-behavior: smooth;
+    }
+  </style>
+</head>
+<body class="min-h-[1024px] bg-light-background text-light-on-background font-body relative overflow-x-hidden selection:bg-light-primary selection:text-light-on-primary" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Luminous Aurora Gradient Atmosphere (Blue, Purple, Pink, Cyan) -->
+  <div aria-hidden="true" class="fixed inset-0 -z-10 overflow-hidden pointer-events-none">
+    <div class="absolute -top-32 -left-24 w-96 h-96 md:w-[620px] md:h-[620px] rounded-full bg-aurora-blue/25 blur-3xl"></div>
+    <div class="absolute top-20 right-0 w-96 h-96 md:w-[580px] md:h-[580px] rounded-full bg-aurora-purple/25 blur-3xl"></div>
+    <div class="absolute top-[38%] -left-20 w-80 h-80 md:w-[520px] md:h-[520px] rounded-full bg-aurora-cyan/25 blur-3xl"></div>
+    <div class="absolute top-[52%] right-10 w-96 h-96 md:w-[560px] md:h-[560px] rounded-full bg-aurora-pink/20 blur-3xl"></div>
+    <div class="absolute bottom-0 left-1/3 w-96 h-96 md:w-[600px] md:h-[600px] rounded-full bg-aurora-purple/20 blur-3xl"></div>
+  </div>
+
+  <!-- Top Navigation Shell (Floating Glass Bar) -->
+  <header class="sticky top-4 z-50 max-w-7xl mx-auto px-4 md:px-8">
+    <div class="rounded-full bg-light-surface-container-lowest/75 backdrop-blur-xl border border-light-surface-container-lowest shadow-lg px-5 py-3 flex items-center justify-between gap-4">
+      <!-- Brand -->
+      <a href="#home" class="flex items-center gap-3 shrink-0 group">
+        <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-gradient-to-br from-aurora-blue via-aurora-purple to-aurora-pink text-light-on-primary shadow-md">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">chair</span>
+        </span>
+        <div class="flex flex-col">
+          <span class="font-display text-title-lg text-light-on-surface tracking-tight leading-none" data-design-text-token="title-lg">FORTUNE FURNITURE</span>
+          <span class="font-label text-label-sm text-light-on-surface-variant hidden sm:inline" data-design-text-token="label-sm">Comfort Meets Affordability</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-6">
+        <a href="#home" class="font-label text-label-lg text-light-primary hover:text-light-primary-container transition-colors duration-state-change" data-design-text-token="label-lg">Home</a>
+        <a href="#bestsellers" class="font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-lg">Shop</a>
+        <a href="#categories" class="font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-lg">Living Room</a>
+        <a href="#categories" class="font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-lg">Bedroom</a>
+        <a href="#categories" class="font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-lg">Dining</a>
+        <a href="#why-fortune" class="font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-lg">About Us</a>
+        <a href="#contact" class="font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-lg">Contact</a>
+      </nav>
+
+      <!-- Actions: Cart, Account, Mobile Menu -->
+      <div class="flex items-center gap-2 shrink-0">
+        <button id="cart-button" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Shopping Cart" class="relative inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-lowest/80 border border-light-outline-variant/60 text-light-on-surface hover:bg-light-surface-container-lowest focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">shopping_bag</span>
+          <span id="cart-count" data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" aria-hidden="true" class="absolute -top-1 -right-1 inline-flex items-center justify-center min-w-5 h-5 px-1 rounded-full bg-light-tertiary text-light-on-tertiary font-label text-label-sm tabular-nums">2</span>
+        </button>
+
+        <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Customer Account" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-lowest/80 border border-light-outline-variant/60 text-light-on-surface hover:bg-light-surface-container-lowest focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">person</span>
+        </button>
+
+        <button id="mobile-menu-btn" type="button" aria-label="Toggle Menu" aria-expanded="false" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-lowest/80 border border-light-outline-variant/60 text-light-on-surface">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div id="mobile-menu" class="hidden lg:hidden mt-3 rounded-md bg-light-surface-container-lowest/90 backdrop-blur-xl border border-light-surface-container-lowest shadow-xl p-5">
+      <nav aria-label="Mobile Navigation" class="grid grid-cols-2 gap-3">
+        <a href="#home" class="font-label text-label-lg text-light-primary py-2 px-3 rounded-DEFAULT bg-light-surface-container-low">Home</a>
+        <a href="#bestsellers" class="font-label text-label-lg text-light-on-surface py-2 px-3 rounded-DEFAULT hover:bg-light-surface-container-low">Shop</a>
+        <a href="#categories" class="font-label text-label-lg text-light-on-surface py-2 px-3 rounded-DEFAULT hover:bg-light-surface-container-low">Living Room</a>
+        <a href="#categories" class="font-label text-label-lg text-light-on-surface py-2 px-3 rounded-DEFAULT hover:bg-light-surface-container-low">Bedroom</a>
+        <a href="#categories" class="font-label text-label-lg text-light-on-surface py-2 px-3 rounded-DEFAULT hover:bg-light-surface-container-low">Dining</a>
+        <a href="#why-fortune" class="font-label text-label-lg text-light-on-surface py-2 px-3 rounded-DEFAULT hover:bg-light-surface-container-low">About Us</a>
+        <a href="#contact" class="font-label text-label-lg text-light-on-surface py-2 px-3 rounded-DEFAULT hover:bg-light-surface-container-low">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="max-w-7xl mx-auto px-4 md:px-8 pt-8 pb-16 flex flex-col gap-16 md:gap-20">
+
+    <!-- HERO SECTION -->
+    <section id="home" class="relative pt-4 md:pt-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+
+        <!-- Left Column: Oversized Editorial Copy & CTAs -->
+        <div class="lg:col-span-5 flex flex-col gap-6 z-10">
+          <div class="inline-flex items-center gap-2 self-start px-4 py-1.5 rounded-full bg-light-surface-container-lowest/75 backdrop-blur-md border border-light-surface-container-lowest shadow-sm">
+            <span class="w-2 h-2 rounded-full bg-aurora-cyan"></span>
+            <span class="font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">Nairobi • Mombasa • Kisumu • Nakuru</span>
+          </div>
+
+          <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-xl" class="font-display text-display-xl-mobile md:text-display-xl text-light-on-surface text-balance">Transform Your Space. Love Your Home.</h1>
+
+          <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty">Discover beautiful, affordable furniture designed to make every space feel like home.</p>
+
+          <div class="flex flex-wrap items-center gap-4 pt-2">
+            <a href="#bestsellers" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg shadow-lg hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-lg">Explore Furniture</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </a>
+
+            <a href="#categories" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full bg-light-surface-container-lowest/75 backdrop-blur-md border border-light-outline-variant text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-lowest focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-lg">View Collections</span>
+            </a>
+          </div>
+
+          <!-- Trust Micro-Strip -->
+          <div class="grid grid-cols-3 gap-3 sm:gap-4 pt-4">
+            <div class="rounded-md bg-light-surface-container-lowest/60 backdrop-blur-md border border-light-surface-container-lowest p-3">
+              <p class="font-title text-title-md sm:text-title-lg text-light-primary tabular-nums whitespace-nowrap" data-design-text-token="title-md">3,200+</p>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Kenyan Homes</p>
+            </div>
+            <div class="rounded-md bg-light-surface-container-lowest/60 backdrop-blur-md border border-light-surface-container-lowest p-3">
+              <p class="font-title text-title-md sm:text-title-lg text-light-secondary tabular-nums whitespace-nowrap" data-design-text-token="title-md">4.9 / 5</p>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Verified Rating</p>
+            </div>
+            <div class="rounded-md bg-light-surface-container-lowest/60 backdrop-blur-md border border-light-surface-container-lowest p-3">
+              <p class="font-title text-title-md sm:text-title-lg text-light-tertiary tabular-nums whitespace-nowrap" data-design-text-token="title-md">2–5 Days</p>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Fast Delivery</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column: Hero Living Room Visual + Floating Translucent Glass Cards -->
+        <div class="lg:col-span-7 relative">
+          <!-- Glowing Accent Aura Behind Hero Photo -->
+          <div aria-hidden="true" class="absolute -inset-4 rounded-xl bg-gradient-to-tr from-aurora-cyan/30 via-aurora-purple/25 to-aurora-pink/30 blur-2xl -z-10"></div>
+
+          <div class="relative rounded-xl overflow-hidden bg-light-surface-container-lowest/50 backdrop-blur-xl border border-light-surface-container-lowest p-2.5 shadow-2xl">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDsJig6y29hVxhK7d9KjCI0M35YoXVNE1ARC8jRkQoUSoiedsFoQkAT6eqlnKxZs_rzVtKdbBWkcdts9wu5yS29FG1u9-FeB8F44V2lEc76h6KLS6TTQBPszfErBwOrUf-hwXdFYby5PRBqHaqHt3BFuAGzaaLnh8ggftPAP8Oy0KkahG7Ebjyq81jRpSiP9SDABasVNw9xtiAklkQQPHhKxkBYgbevowv755LTMGTioA7jyzT0rIY17Uc" alt="Contemporary Kenyan living room with a plush curved sofa, travertine coffee table, and indoor greenery" class="w-full h-72 sm:h-96 lg:h-[500px] object-cover rounded-lg">
+
+            <!-- Floating Card 1 (Top Left): Promotional Offer -->
+            <div data-component-id="card-hero-offer" data-component-type="card" data-component-variant="elevated" class="hidden sm:flex absolute top-6 left-6 max-w-xs rounded-md bg-light-surface-container-lowest/80 backdrop-blur-xl border border-light-surface-container-lowest p-4 shadow-xl items-center gap-3">
+              <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-gradient-to-br from-aurora-pink to-aurora-purple text-light-on-primary shrink-0">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">local_offer</span>
+              </span>
+              <div>
+                <p class="font-label text-label-sm text-light-tertiary" data-design-text-token="label-sm">SEASONAL OFFER</p>
+                <p class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Save up to 25% on Living Sets</p>
+              </div>
+            </div>
+
+            <!-- Floating Card 2 (Bottom Left): Customer Benefit -->
+            <div data-component-id="card-hero-benefit" data-component-type="card" data-component-variant="elevated" class="hidden md:flex absolute bottom-6 left-6 rounded-md bg-light-surface-container-lowest/80 backdrop-blur-xl border border-light-surface-container-lowest px-4 py-3 shadow-xl items-center gap-3">
+              <span class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-secondary-container text-light-on-secondary-container shrink-0">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">local_shipping</span>
+              </span>
+              <div>
+                <p class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Free Nairobi Delivery</p>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Orders over KSh 35,000 • M-Pesa Ready</p>
+              </div>
+            </div>
+
+            <!-- Floating Card 3 (Bottom Right): Featured Product -->
+            <div data-component-id="card-hero-product" data-component-type="card" data-component-variant="elevated" class="sm:absolute sm:bottom-6 sm:right-6 mt-3 sm:mt-0 w-full sm:w-64 rounded-md bg-light-surface-container-lowest/80 backdrop-blur-xl border border-light-surface-container-lowest p-4 shadow-xl flex flex-col gap-2">
+              <div class="flex items-center justify-between gap-2">
+                <span class="px-2.5 py-0.5 rounded-full bg-discount-bg text-on-discount-bg font-label text-label-sm" data-design-text-token="label-sm">-20% OFF</span>
+                <div class="flex items-center gap-1">
+                  <span class="material-symbols-outlined text-star-gold text-label-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="font-label text-label-sm text-light-on-surface tabular-nums" data-design-text-token="label-sm">4.9</span>
+                </div>
+              </div>
+              <p class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Kilimani Velvet 3-Seater</p>
+              <div class="flex items-center justify-between gap-2">
+                <span class="font-title text-title-lg text-light-primary tabular-nums" data-design-text-token="title-lg">KSh 48,500</span>
+                <button type="button" data-add-to-cart="Kilimani Velvet 3-Seater" class="px-3.5 py-1.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm hover:bg-light-primary-container transition-colors duration-state-change">
+                  Add
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SHOP BY CATEGORY -->
+    <section id="categories" class="flex flex-col gap-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+        <div class="flex flex-col gap-2">
+          <span class="font-label text-label-lg text-light-secondary" data-design-text-token="label-lg">CURATED SPACES</span>
+          <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Shop by Category</h2>
+        </div>
+        <p class="font-body text-body-md text-light-on-surface-variant max-w-md" data-design-text-token="body-md">
+          Thoughtfully proportioned pieces for apartments, family homes, and workspaces across Kenya.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 items-stretch">
+        <a href="#bestsellers" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full rounded-md bg-light-surface-container-lowest/75 backdrop-blur-xl border border-light-surface-container-lowest p-4 shadow-lg hover:-translate-y-1 transition-transform duration-card-hover ease-card-hover flex flex-col justify-between gap-4">
+          <div class="overflow-hidden rounded-DEFAULT h-44 bg-light-surface-container-low">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCwIO_qzPe1DrHhDiIo3pIYbjHT-bNaJEA7WhQlW4M5rA8OIivmxzHFis4L5OWS3GgVdRxWwU-YYBLNWIMWqUjW-YaUm8t51GCevFcD2cfXSybiiCGro92D3yZByI7sxOlwl6xCpJ6smZLMmbWBErIPb7LuQzREgfstG7mkcKQ0ES04H6M4jSzOGFmd1dbzB-A1COj9B7C5BPWPi7_E2SuOPFeRmTGJET5XPO7tqb4KVN_fY42b9cP_tA" alt="Modern living room sofa and accent table" class="w-full h-full object-cover">
+          </div>
+          <header class="flex items-center justify-between gap-2">
+            <div>
+              <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Living Room</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant tabular-nums" data-design-text-token="body-sm">From KSh 14,500 • 42 items</p>
+            </div>
+            <span class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface-container text-light-primary">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </span>
+          </header>
+        </a>
+
+        <a href="#bestsellers" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full rounded-md bg-light-surface-container-lowest/75 backdrop-blur-xl border border-light-surface-container-lowest p-4 shadow-lg hover:-translate-y-1 transition-transform duration-card-hover ease-card-hover flex flex-col justify-between gap-4">
+          <div class="overflow-hidden rounded-DEFAULT h-44 bg-light-surface-container-low">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDQf8VNlylLQn-5_V2ulkV9QYudZJYPhAX9p3kQqcx2jt5i566SZVOIgrRY-ci6larGUAJpdC1cv65jf5DXHdRpl1EroZpnxJ8LfnkUYMMMEhW738NvXYI-J-8lsdRjLksWu5L9abDWqLX53gr8DIJKg0ebQ9SXEkD7MMbY9a0_T34H_AxF0qMYuya_seWqJPkiTqatYVZkIzD5khQ8XtZOyBtJdiS03iJCF__V-SQECkciUQE" alt="Serene modern bedroom with upholstered bed" class="w-full h-full object-cover">
+          </div>
+          <header class="flex items-center justify-between gap-2">
+            <div>
+              <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Bedroom</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant tabular-nums" data-design-text-token="body-sm">From KSh 12,000 • 31 items</p>
+            </div>
+            <span class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface-container text-light-primary">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </span>
+          </header>
+        </a>
+
+        <a href="#bestsellers" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full rounded-md bg-light-surface-container-lowest/75 backdrop-blur-xl border border-light-surface-container-lowest p-4 shadow-lg hover:-translate-y-1 transition-transform duration-card-hover ease-card-hover flex flex-col justify-between gap-4">
+          <div class="overflow-hidden rounded-DEFAULT h-44 bg-light-surface-container-low">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBW_if3Wx2m3OQs3V_O7Frvj4cWnyVa0ceR2rGjhqqb4iq7Gq0nfkJrvN2Cz5-jMtjVkZvVIoSUe-gD9WHxlGprp4ZfvrkCTqBHeETg6ZgbHoXJr2yZI-blZu73SYeoroyzr2sq0riFIFQLzBgLMhxNr1cJf8sNwk2LvWlSJDK-FS8pXAg_c5fb06SBfoanQIm1BOriLXmhg1f0p0xNINGglsGmNQdl5yGGZYhwLx9AJvAqnA" alt="Solid oak 6-seater dining table and chairs" class="w-full h-full object-cover">
+          </div>
+          <header class="flex items-center justify-between gap-2">
+            <div>
+              <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Dining</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant tabular-nums" data-design-text-token="body-sm">From KSh 28,900 • 24 items</p>
+            </div>
+            <span class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface-container text-light-primary">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </span>
+          </header>
+        </a>
+
+        <a href="#new-arrivals" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full rounded-md bg-light-surface-container-lowest/75 backdrop-blur-xl border border-light-surface-container-lowest p-4 shadow-lg hover:-translate-y-1 transition-transform duration-card-hover ease-card-hover flex flex-col justify-between gap-4">
+          <div class="overflow-hidden rounded-DEFAULT h-44 bg-light-surface-container-low">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBt7oBTFjliFMmPqhHkP5PArQEYz5RchznL14U3ahOVww3f2Y81lpQR_zREInco_zN5NsLJoAEgHolrx6J25prS_dPoXQGxChjyMLr240dgjv1gHvEiSBZI7ZpbXWDMe6FwWFOgfmBUtS9F2iQ-M0kNNXwc63YcgAb6D1sCfPfmt6ND4nMmh9KZTIB624lBjqgmxgVK_x_Z-2C-lOU8xXoRb5IOeSf3ha3crWllzbpny7_mQw" alt="Bright modern home office desk and ergonomic chair" class="w-full h-full object-cover">
+          </div>
+          <header class="flex items-center justify-between gap-2">
+            <div>
+              <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Home Office</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant tabular-nums" data-design-text-token="body-sm">From KSh 11,500 • 19 items</p>
+            </div>
+            <span class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface-container text-light-primary">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </span>
+          </header>
+        </a>
+      </div>
+    </section>
+
+    <!-- BEST-SELLING FURNITURE -->
+    <section id="bestsellers" class="flex flex-col gap-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+        <div class="flex flex-col gap-2">
+          <span class="font-label text-label-lg text-light-primary" data-design-text-token="label-lg">CUSTOMER FAVORITES</span>
+          <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Best-Selling Furniture</h2>
+        </div>
+        <a href="#special-offers" class="font-label text-label-lg text-light-primary hover:underline inline-flex items-center gap-1 self-start md:self-auto">
+          <span data-design-text-token="label-lg">See seasonal deals</span>
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+        </a>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 items-stretch">
+
+        <!-- Product 1 -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full rounded-md bg-light-surface-container-lowest/80 backdrop-blur-xl border border-light-surface-container-lowest p-4 shadow-lg hover:-translate-y-1 transition-transform duration-card-hover ease-card-hover flex flex-col justify-between gap-4">
+          <div class="flex flex-col gap-3">
+            <div class="relative overflow-hidden rounded-DEFAULT h-52 bg-light-surface-container-low">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBLTJ9sIKFF9NjHryYGzr0pF4J__cia329-8tKlU5kvREFT08pvNkc-J8VRPiSW4JRr623R9Jqrw9O-2JsLDkrSaXDwTfyMbLCAvNBf-H0imHl_XVWC2btErlSjX9d4qEN_QwIR3E841XX-hOYF6o9ErdepLlJALtwyBP6kgFolBMlFAyF_Oy7CK0Z08bgvsIKey2jl9kf41-jp-KFKS5HyUSznsruNc0Jlu-bgdsJtU21qZs6-XP5fptA-4g" alt="Kilimani Velvet 3-Seater Sofa" class="w-full h-full object-cover">
+              <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-discount-bg text-on-discount-bg font-label text-label-sm" data-design-text-token="label-sm">-20% OFF</span>
+            </div>
+            <header class="flex flex-col gap-1">
+              <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Kilimani Velvet 3-Seater</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Living Room • Solid Cypress Frame</p>
+            </header>
+            <div class="flex items-center justify-between gap-2">
+              <div class="flex items-baseline gap-2">
+                <span class="font-title text-title-lg text-light-primary tabular-nums" data-design-text-token="title-lg">KSh 48,500</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant line-through tabular-nums" data-design-text-token="body-sm">KSh 60,000</span>
+              </div>
+              <div class="flex items-center gap-1">
+                <span class="material-symbols-outlined text-star-gold text-label-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                <span class="font-label text-label-sm text-light-on-surface tabular-nums" data-design-text-token="label-sm">4.9</span>
+              </div>
+            </div>
+          </div>
+          <footer>
+            <button type="button" data-add-to-cart="Kilimani Velvet 3-Seater" class="inline-flex items-center justify-center gap-2 w-full px-4 py-2.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">add_shopping_cart</span>
+              <span data-design-text-token="label-lg">Add to Cart</span>
+            </button>
+          </footer>
+        </article>
+
+        <!-- Product 2 -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full rounded-md bg-light-surface-container-lowest/80 backdrop-blur-xl border border-light-surface-container-lowest p-4 shadow-lg hover:-translate-y-1 transition-transform duration-card-hover ease-card-hover flex flex-col justify-between gap-4">
+          <div class="flex flex-col gap-3">
+            <div class="relative overflow-hidden rounded-DEFAULT h-52 bg-light-surface-container-low">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDXk5BMYq0EmRgIUpjYXP2N6B849EsQolWlOpZChtQJq7rDAGLg7kpxNEJy-YJIBX3D-wzKnKobeRmbRCdW8tP6FX6wAmiPSUxdXvy-WgZZcSMZDRId7abY0zB1fpaa7wS0sWh-Zbt8OLmkU_iIuskXrasZflcJnsAYaY9azH5Wn1vFPpwhT-on4dKdz47tjjR9DszEgaK6MPYiihblZJzWM8Cc9tBGIK2KiopU8KuGz-8CvzqMJKjKJ8V-KOYn9vlsVw" alt="Nairobi Round Mvule Coffee Table" class="w-full h-full object-cover">
+              <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-discount-bg text-on-discount-bg font-label text-label-sm" data-design-text-token="label-sm">-15% OFF</span>
+            </div>
+            <header class="flex flex-col gap-1">
+              <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Nairobi Mvule Coffee Table</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Living Room • Tempered Glass Top</p>
+            </header>
+            <div class="flex items-center justify-between gap-2">
+              <div class="flex items-baseline gap-2">
+                <span class="font-title text-title-lg text-light-primary tabular-nums" data-design-text-token="title-lg">KSh 16,800</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant line-through tabular-nums" data-design-text-token="body-sm">KSh 19,800</span>
+              </div>
+              <div class="flex items-center gap-1">
+                <span class="material-symbols-outlined text-star-gold text-label-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                <span class="font-label text-label-sm text-light-on-surface tabular-nums" data-design-text-token="label-sm">4.8</span>
+              </div>
+            </div>
+          </div>
+          <footer>
+            <button type="button" data-add-to-cart="Nairobi Mvule Coffee Table" class="inline-flex items-center justify-center gap-2 w-full px-4 py-2.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">add_shopping_cart</span>
+              <span data-design-text-token="label-lg">Add to Cart</span>
+            </button>
+          </footer>
+        </article>
+
+        <!-- Product 3 -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full rounded-md bg-light-surface-container-lowest/80 backdrop-blur-xl border border-light-surface-container-lowest p-4 shadow-lg hover:-translate-y-1 transition-transform duration-card-hover ease-card-hover flex flex-col justify-between gap-4">
+          <div class="flex flex-col gap-3">
+            <div class="relative overflow-hidden rounded-DEFAULT h-52 bg-light-surface-container-low">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCZSlqYrisQ6MYAjcb0ffLQIx4jLrwCWvXd1eq6dab3X_Gbb3mzwhcMUy7K25aDCf6SHWH_zP9vpQErnGVSn8KVu5KmlkSCCPVz2lZHCpN_fgwfkJ7uUKeqOK3cq9Oq5aeCfbZWUj3axej7seHmlkpkWbJAb0qwAQ7P4n8OUo03uYuQJ63eZfrYfwSqJiXrIBqM8ffkfhsK4Vdg1klf5w_qYy-0cv1nNp-FU3O6A0XHKQ4Vyk3x3rK9" alt="Karen Bouclé Queen Bed Frame" class="w-full h-full object-cover">
+              <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-light-secondary text-light-on-secondary font-label text-label-sm" data-design-text-token="label-sm">BESTSELLER</span>
+            </div>
+            <header class="flex flex-col gap-1">
+              <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Karen Bouclé Queen Bed</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Bedroom • 5x6 Upholstered Headboard</p>
+            </header>
+            <div class="flex items-center justify-between gap-2">
+              <div class="flex items-baseline gap-2">
+                <span class="font-title text-title-lg text-light-primary tabular-nums" data-design-text-token="title-lg">KSh 39,900</span>
+              </div>
+              <div class="flex items-center gap-1">
+                <span class="material-symbols-outlined text-star-gold text-label-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                <span class="font-label text-label-sm text-light-on-surface tabular-nums" data-design-text-token="label-sm">4.9</span>
+              </div>
+            </div>
+          </div>
+          <footer>
+            <button type="button" data-add-to-cart="Karen Bouclé Queen Bed" class="inline-flex items-center justify-center gap-2 w-full px-4 py-2.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">add_shopping_cart</span>
+              <span data-design-text-token="label-lg">Add to Cart</span>
+            </button>
+          </footer>
+        </article>
+
+        <!-- Product 4 -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full rounded-md bg-light-surface-container-lowest/80 backdrop-blur-xl border border-light-surface-container-lowest p-4 shadow-lg hover:-translate-y-1 transition-transform duration-card-hover ease-card-hover flex flex-col justify-between gap-4">
+          <div class="flex flex-col gap-3">
+            <div class="relative overflow-hidden rounded-DEFAULT h-52 bg-light-surface-container-low">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBNsEaEWvzzO0d8YZYdL1lNPScE-esnEKP1FhAbbZyFQUv5TyBplPSltC3TEPxmQya3-gxhF9tKgUamZPkrs5CJ-wNxfUMUoWgkoDfmREyRUztIM1VYFK4KIY3uS1tn41jTVin7r32nRrhCkOBCFZ0koliA4K9adRQ_PzkXpMY6yY39UTFHbcAI58yJe2jlTdN8ynhNi1SQF3exw2gnUCtWi0sE_bjSP9KHco9UdaxPel4fPe4ZLuN-6U87F0U" alt="Mombasa 6-Seater Oak Dining Set" class="w-full h-full object-cover">
+              <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-discount-bg text-on-discount-bg font-label text-label-sm" data-design-text-token="label-sm">-10% OFF</span>
+            </div>
+            <header class="flex flex-col gap-1">
+              <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Mombasa 6-Seater Dining Set</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Dining • Solid Oak &amp; Linen Chairs</p>
+            </header>
+            <div class="flex items-center justify-between gap-2">
+              <div class="flex items-baseline gap-2">
+                <span class="font-title text-title-lg text-light-primary tabular-nums" data-design-text-token="title-lg">KSh 54,000</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant line-through tabular-nums" data-design-text-token="body-sm">KSh 60,000</span>
+              </div>
+              <div class="flex items-center gap-1">
+                <span class="material-symbols-outlined text-star-gold text-label-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                <span class="font-label text-label-sm text-light-on-surface tabular-nums" data-design-text-token="label-sm">4.8</span>
+              </div>
+            </div>
+          </div>
+          <footer>
+            <button type="button" data-add-to-cart="Mombasa 6-Seater Dining Set" class="inline-flex items-center justify-center gap-2 w-full px-4 py-2.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">add_shopping_cart</span>
+              <span data-design-text-token="label-lg">Add to Cart</span>
+            </button>
+          </footer>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- SPECIAL OFFERS & DISCOUNTS -->
+    <section id="special-offers">
+      <div class="relative rounded-xl overflow-hidden bg-gradient-to-r from-aurora-blue/20 via-aurora-purple/20 to-aurora-pink/20 backdrop-blur-xl border border-light-surface-container-lowest shadow-2xl p-6 md:p-10">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+          <div class="lg:col-span-6 flex flex-col gap-5">
+            <span class="inline-flex items-center gap-2 self-start px-3.5 py-1 rounded-full bg-discount-bg text-on-discount-bg font-label text-label-sm" data-design-text-token="label-sm">
+              LIMITED TIME OFFER • SAVE KSh 18,500
+            </span>
+            <h2 class="font-display text-display-lg-mobile md:text-display-lg text-light-on-surface text-balance" data-design-text-token="display-lg">
+              The Nairobi Living Room Bundle
+            </h2>
+            <p class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-lg">
+              Pair our signature L-shaped sectional sofa with a solid mvule coffee table and woven accent rug. Pay via M-Pesa or split into 3 monthly installments.
+            </p>
+            <div class="flex flex-wrap items-baseline gap-4">
+              <span class="font-headline text-headline-lg text-light-primary tabular-nums" data-design-text-token="headline-lg">KSh 74,500</span>
+              <span class="font-body text-body-lg text-light-on-surface-variant line-through tabular-nums" data-design-text-token="body-lg">KSh 93,000</span>
+            </div>
+            <div class="flex flex-wrap items-center gap-4 pt-1">
+              <button type="button" data-add-to-cart="Nairobi Living Room Bundle" class="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg shadow-lg hover:bg-light-primary-container transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">add_shopping_cart</span>
+                <span data-design-text-token="label-lg">Claim Bundle Offer</span>
+              </button>
+              <span class="font-label text-label-lg text-light-on-surface-variant" data-design-text-token="label-lg">Free assembly in Nairobi</span>
+            </div>
+          </div>
+
+          <div class="lg:col-span-6">
+            <div class="rounded-lg overflow-hidden border border-light-surface-container-lowest shadow-xl">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrD812zMccbSbd9bATCuf-uje-o6VvIMxWKX394ftQpH2QODBc6YhKosmXCB_k0BpbcfMXpYat44gzzwOn70jwNv8NdLEKQvHf1S7vG9lZkdhH8AyNuS7XtTLuboi2a3HWbssNYQXlNLMC_MxoEHTB4QXqeI7KPVkJu2UjRzaOaw27rjm_f2qqQ67Tsfl3Niwrx90ZP-gNq0acVqYhR8PqnKdWw5pUmxbCdZUHV8yR8yoP5y3n-aWxhmS3qqVS4" alt="Sunlit apartment living room featuring L-shaped sofa and coffee table bundle" class="w-full h-64 md:h-80 object-cover">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- NEW ARRIVALS -->
+    <section id="new-arrivals" class="flex flex-col gap-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+        <div class="flex flex-col gap-2">
+          <span class="font-label text-label-lg text-light-tertiary" data-design-text-token="label-lg">JUST LANDED</span>
+          <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">New Arrivals</h2>
+        </div>
+        <p class="font-body text-body-md text-light-on-surface-variant max-w-md" data-design-text-token="body-md">
+          Fresh silhouettes crafted for warm Kenyan evenings and bright sunlit mornings.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 items-stretch">
+
+        <!-- New 1 -->
+        <article class="h-full rounded-md bg-light-surface-container-lowest/80 backdrop-blur-xl border border-light-surface-container-lowest p-4 shadow-lg hover:-translate-y-1 transition-transform duration-card-hover ease-card-hover flex flex-col justify-between gap-4">
+          <div class="flex flex-col gap-3">
+            <div class="relative overflow-hidden rounded-DEFAULT h-52 bg-light-surface-container-low">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAm8u9qqgJ25CVO4ZV1wj6-TlfTEn9RtO5Cp2BHZi0hGIezzCrmRahlR0VzKGPhCkYzTMiS4iTw0tY6juKPitKHDqxZQS_kwDrJUMetZQl0zVOHn9FEgkNBHub5BlPOVV0DKVASQfYH0hbR2uMTUg_j-430xh5TP9Quk6abNC2DDV24sM3NqLqDN4_jfY1nMTspcB3d1Svk3Hu0TzBfA446hT_b8QyhK5T5nb3mQeh-QSEAUbC4Yx2IFlwmmR1g8ng" alt="Westlands Blush Velvet Armchair" class="w-full h-full object-cover">
+              <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm" data-design-text-token="label-sm">NEW</span>
+            </div>
+            <header class="flex flex-col gap-1">
+              <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Westlands Velvet Armchair</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Living Room • Blush Rose Velvet</p>
+            </header>
+            <div class="flex items-center justify-between gap-2">
+              <span class="font-title text-title-lg text-light-primary tabular-nums" data-design-text-token="title-lg">KSh 24,500</span>
+              <div class="flex items-center gap-1">
+                <span class="material-symbols-outlined text-star-gold text-label-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                <span class="font-label text-label-sm text-light-on-surface tabular-nums" data-design-text-token="label-sm">5.0</span>
+              </div>
+            </div>
+          </div>
+          <footer>
+            <button type="button" data-add-to-cart="Westlands Velvet Armchair" class="inline-flex items-center justify-center gap-2 w-full px-4 py-2.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">add_shopping_cart</span>
+              <span data-design-text-token="label-lg">Add to Cart</span>
+            </button>
+          </footer>
+        </article>
+
+        <!-- New 2 -->
+        <article class="h-full rounded-md bg-light-surface-container-lowest/80 backdrop-blur-xl border border-light-surface-container-lowest p-4 shadow-lg hover:-translate-y-1 transition-transform duration-card-hover ease-card-hover flex flex-col justify-between gap-4">
+          <div class="flex flex-col gap-3">
+            <div class="relative overflow-hidden rounded-DEFAULT h-52 bg-light-surface-container-low">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCbi-L7GmxA9i2ieeUMwSfSpIKW8G_C5AZeL8CBLbHyQydZRPXtjtUCTBHspffnqwWQYiXO1oINIEgW6m-wju13xTv8sR3QU6AgO1qCV4N7GtJCjg16hSLB-Su8HPI3sbQFVfAxkSoJPMS3EPDSek_bVd77JEuBGr37JeG4JeqE6pST2mPAcln7JoTS_kYi4t3HeUfFMLZt2HpW0Q8qagZu8Yw-CIcza-kVMk2ki7dEDkTgAsjBjS_k_jHBGkYIoReh" alt="Lavington Fluted TV Console" class="w-full h-full object-cover">
+              <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-discount-bg text-on-discount-bg font-label text-label-sm" data-design-text-token="label-sm">-12% OFF</span>
+            </div>
+            <header class="flex flex-col gap-1">
+              <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Lavington Fluted TV Console</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Living Room • Fits up to 75&#34; TV</p>
+            </header>
+            <div class="flex items-center justify-between gap-2">
+              <div class="flex items-baseline gap-2">
+                <span class="font-title text-title-lg text-light-primary tabular-nums" data-design-text-token="title-lg">KSh 29,900</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant line-through tabular-nums" data-design-text-token="body-sm">KSh 34,000</span>
+              </div>
+              <div class="flex items-center gap-1">
+                <span class="material-symbols-outlined text-star-gold text-label-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                <span class="font-label text-label-sm text-light-on-surface tabular-nums" data-design-text-token="label-sm">4.8</span>
+              </div>
+            </div>
+          </div>
+          <footer>
+            <button type="button" data-add-to-cart="Lavington Fluted TV Console" class="inline-flex items-center justify-center gap-2 w-full px-4 py-2.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">add_shopping_cart</span>
+              <span data-design-text-token="label-lg">Add to Cart</span>
+            </button>
+          </footer>
+        </article>
+
+        <!-- New 3 -->
+        <article class="h-full rounded-md bg-light-surface-container-lowest/80 backdrop-blur-xl border border-light-surface-container-lowest p-4 shadow-lg hover:-translate-y-1 transition-transform duration-card-hover ease-card-hover flex flex-col justify-between gap-4">
+          <div class="flex flex-col gap-3">
+            <div class="relative overflow-hidden rounded-DEFAULT h-52 bg-light-surface-container-low">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBOp7kdT_Ug7an7oCqeKbQfwIa0qtBRTE_yYj2xvjcHbegW7mQ9tXZQw1G4y_WDEYRgv5TjPJsZ98nNwAsCRog_cAbrbj7dZ4x-97lPowUDzF2p8UQKMhnCGqtcSeyNn4w8hFTwaBb2VjY3hvNFyAyFzsufgAEaAY5k-eK7r5yXl1F8edFEpqQ5H83V64KlHQfrC3ulllB-l0cACc5NyhlNjxHf11F1yOwX9uRD1-aJgXgYc1Md9YD8002JtW0" alt="Runda Open Oak Bookshelf" class="w-full h-full object-cover">
+              <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm" data-design-text-token="label-sm">NEW</span>
+            </div>
+            <header class="flex flex-col gap-1">
+              <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Runda Open Oak Bookshelf</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Home Office • 5-Tier Steel &amp; Oak</p>
+            </header>
+            <div class="flex items-center justify-between gap-2">
+              <span class="font-title text-title-lg text-light-primary tabular-nums" data-design-text-token="title-lg">KSh 19,500</span>
+              <div class="flex items-center gap-1">
+                <span class="material-symbols-outlined text-star-gold text-label-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                <span class="font-label text-label-sm text-light-on-surface tabular-nums" data-design-text-token="label-sm">4.9</span>
+              </div>
+            </div>
+          </div>
+          <footer>
+            <button type="button" data-add-to-cart="Runda Open Oak Bookshelf" class="inline-flex items-center justify-center gap-2 w-full px-4 py-2.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">add_shopping_cart</span>
+              <span data-design-text-token="label-lg">Add to Cart</span>
+            </button>
+          </footer>
+        </article>
+
+        <!-- New 4 -->
+        <article class="h-full rounded-md bg-light-surface-container-lowest/80 backdrop-blur-xl border border-light-surface-container-lowest p-4 shadow-lg hover:-translate-y-1 transition-transform duration-card-hover ease-card-hover flex flex-col justify-between gap-4">
+          <div class="flex flex-col gap-3">
+            <div class="relative overflow-hidden rounded-DEFAULT h-52 bg-light-surface-container-low">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrB10eMB1hRYGCemh47m0h4_EpRySd23ZFy4_l8GIMm7WmtihJ1P1myS5QOGM_N4_3nU9ZQCQF0ZH3edYmnlcfqVrVO6KbO6a60baXseqPu-nSMC1QnmJggVdg3m_kk7ju4xNcRwIE81ki_a15_jIMYygLK0l0VTFSLICL5P3ZWQaPAUg9Ih9Meh8O12UpE7hPRQUDFkfZlof1QD9F5dTO5CgeMUuaSXS71wDqIG73UuODolrQThWE_sH-DKWSELcAh3bK7R" alt="Kileleshwa Walnut Nightstand" class="w-full h-full object-cover">
+              <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm" data-design-text-token="label-sm">NEW</span>
+            </div>
+            <header class="flex flex-col gap-1">
+              <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Kileleshwa Walnut Nightstand</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Bedroom • Soft-Close Drawers</p>
+            </header>
+            <div class="flex items-center justify-between gap-2">
+              <span class="font-title text-title-lg text-light-primary tabular-nums" data-design-text-token="title-lg">KSh 12,400</span>
+              <div class="flex items-center gap-1">
+                <span class="material-symbols-outlined text-star-gold text-label-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                <span class="font-label text-label-sm text-light-on-surface tabular-nums" data-design-text-token="label-sm">4.7</span>
+              </div>
+            </div>
+          </div>
+          <footer>
+            <button type="button" data-add-to-cart="Kileleshwa Walnut Nightstand" class="inline-flex items-center justify-center gap-2 w-full px-4 py-2.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">add_shopping_cart</span>
+              <span data-design-text-token="label-lg">Add to Cart</span>
+            </button>
+          </footer>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- WHY CHOOSE FORTUNE FURNITURE -->
+    <section id="why-fortune" class="flex flex-col gap-8">
+      <div class="flex flex-col gap-2 text-center max-w-2xl mx-auto">
+        <span class="font-label text-label-lg text-light-secondary" data-design-text-token="label-lg">THE FORTUNE PROMISE</span>
+        <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Why Choose Fortune Furniture</h2>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 items-stretch">
+        <div class="h-full rounded-md bg-light-surface-container-lowest/75 backdrop-blur-xl border border-light-surface-container-lowest p-6 shadow-lg flex flex-col gap-3">
+          <span class="inline-flex items-center justify-center w-12 h-12 rounded-full bg-light-surface-container text-light-primary">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">verified</span>
+          </span>
+          <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Solid Kenyan Timber</h3>
+          <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Kiln-dried cypress and mvule frames built to last through years of family life.</p>
+        </div>
+
+        <div class="h-full rounded-md bg-light-surface-container-lowest/75 backdrop-blur-xl border border-light-surface-container-lowest p-6 shadow-lg flex flex-col gap-3">
+          <span class="inline-flex items-center justify-center w-12 h-12 rounded-full bg-light-secondary-container text-light-on-secondary-container">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">payments</span>
+          </span>
+          <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Honest KSh Pricing</h3>
+          <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Direct workshop-to-home pricing with zero showroom markups and clear totals.</p>
+        </div>
+
+        <div class="h-full rounded-md bg-light-surface-container-lowest/75 backdrop-blur-xl border border-light-surface-container-lowest p-6 shadow-lg flex flex-col gap-3">
+          <span class="inline-flex items-center justify-center w-12 h-12 rounded-full bg-light-surface-container text-light-tertiary">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">local_shipping</span>
+          </span>
+          <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Countrywide Delivery</h3>
+          <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Free Nairobi delivery over KSh 35,000, plus reliable dispatch to Mombasa, Kisumu, and Eldoret.</p>
+        </div>
+
+        <div class="h-full rounded-md bg-light-surface-container-lowest/75 backdrop-blur-xl border border-light-surface-container-lowest p-6 shadow-lg flex flex-col gap-3">
+          <span class="inline-flex items-center justify-center w-12 h-12 rounded-full bg-light-surface-container text-light-primary">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">smartphone</span>
+          </span>
+          <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">M-Pesa &amp; Installments</h3>
+          <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Pay seamlessly with M-Pesa Till or split larger orders into flexible monthly plans.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CUSTOMER TESTIMONIALS -->
+    <section class="flex flex-col gap-8">
+      <div class="flex flex-col gap-2">
+        <span class="font-label text-label-lg text-light-primary" data-design-text-token="label-lg">LOVED ACROSS KENYA</span>
+        <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">What Our Customers Say</h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch">
+        <article class="h-full rounded-md bg-light-surface-container-lowest/75 backdrop-blur-xl border border-light-surface-container-lowest p-6 shadow-lg flex flex-col justify-between gap-4">
+          <div class="flex flex-col gap-3">
+            <div class="flex items-center gap-1 text-star-gold" aria-label="5 out of 5 stars">
+              <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+              <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+              <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+              <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+              <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+            </div>
+            <p class="font-body text-body-md text-light-on-surface text-pretty" data-design-text-token="body-md">
+              &#34;The Kilimani 3-Seater transformed our apartment. Delivery to Kileleshwa took two days and the team assembled everything cleanly.&#34;
+            </p>
+          </div>
+          <footer class="flex items-center justify-between pt-2 border-t border-light-outline-variant/40">
+            <div>
+              <p class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Wanjiku Mwangi</p>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Kileleshwa, Nairobi</p>
+            </div>
+            <span class="font-label text-label-sm text-light-secondary" data-design-text-token="label-sm">Verified Buyer</span>
+          </footer>
+        </article>
+
+        <article class="h-full rounded-md bg-light-surface-container-lowest/75 backdrop-blur-xl border border-light-surface-container-lowest p-6 shadow-lg flex flex-col justify-between gap-4">
+          <div class="flex flex-col gap-3">
+            <div class="flex items-center gap-1 text-star-gold" aria-label="5 out of 5 stars">
+              <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+              <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+              <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+              <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+              <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+            </div>
+            <p class="font-body text-body-md text-light-on-surface text-pretty" data-design-text-token="body-md">
+              &#34;Unbeatable value in KSh. We furnished our entire dining room for under sixty thousand and guests always ask where we bought the set.&#34;
+            </p>
+          </div>
+          <footer class="flex items-center justify-between pt-2 border-t border-light-outline-variant/40">
+            <div>
+              <p class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Brian Ochieng</p>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Nyali, Mombasa</p>
+            </div>
+            <span class="font-label text-label-sm text-light-secondary" data-design-text-token="label-sm">Verified Buyer</span>
+          </footer>
+        </article>
+
+        <article class="h-full rounded-md bg-light-surface-container-lowest/75 backdrop-blur-xl border border-light-surface-container-lowest p-6 shadow-lg flex flex-col justify-between gap-4">
+          <div class="flex flex-col gap-3">
+            <div class="flex items-center gap-1 text-star-gold" aria-label="5 out of 5 stars">
+              <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+              <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+              <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+              <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+              <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+            </div>
+            <p class="font-body text-body-md text-light-on-surface text-pretty" data-design-text-token="body-md">
+              &#34;Being able to pay with M-Pesa and inspect the Karen Bouclé Bed in person at their Ngong Road showroom gave me complete peace of mind.&#34;
+            </p>
+          </div>
+          <footer class="flex items-center justify-between pt-2 border-t border-light-outline-variant/40">
+            <div>
+              <p class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Amina Kassim</p>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Westlands, Nairobi</p>
+            </div>
+            <span class="font-label text-label-sm text-light-secondary" data-design-text-token="label-sm">Verified Buyer</span>
+          </footer>
+        </article>
+      </div>
+    </section>
+
+    <!-- NEWSLETTER SUBSCRIPTION -->
+    <section>
+      <div class="rounded-xl bg-gradient-to-br from-aurora-cyan/20 via-aurora-purple/20 to-aurora-pink/25 backdrop-blur-xl border border-light-surface-container-lowest p-8 md:p-12 shadow-xl">
+        <div class="max-w-2xl mx-auto text-center flex flex-col items-center gap-5">
+          <span class="font-label text-label-lg text-light-primary" data-design-text-token="label-lg">JOIN 12,000+ KENYAN HOMEOWNERS</span>
+          <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">
+            Get KSh 2,500 Off Your First Order
+          </h2>
+          <p class="font-body text-body-md text-light-on-surface-variant max-w-lg text-pretty" data-design-text-token="body-md">
+            Receive early access to seasonal clearance sales, new Nairobi showroom arrivals, and interior styling tips.
+          </p>
+
+          <form id="newsletter-form" class="w-full max-w-lg flex flex-col sm:flex-row items-stretch sm:items-center gap-3 pt-2">
+            <label for="newsletter-email" class="sr-only">Email address</label>
+            <div class="flex-1 flex items-center gap-2 px-4 py-3 rounded-full bg-light-surface-container-lowest/90 border border-light-outline-variant focus-within:border-light-primary focus-within:ring-2 focus-within:ring-light-primary/20">
+              <span class="material-symbols-outlined text-light-on-surface-variant" aria-hidden="true">mail</span>
+              <input id="newsletter-email" type="email" required placeholder="wanjiku@example.co.ke" inputmode="email" class="w-full bg-transparent border-0 p-0 font-body text-body-md text-light-on-surface placeholder:text-light-outline focus:ring-0">
+            </div>
+            <button type="submit" class="px-6 py-3.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change shrink-0">
+              Subscribe for Offers
+            </button>
+          </form>
+          <p id="newsletter-feedback" class="hidden font-label text-label-lg text-light-secondary"></p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FULL FOOTER -->
+  <footer id="contact" class="border-t border-light-surface-container-lowest bg-light-surface-container-lowest/70 backdrop-blur-xl">
+    <div class="max-w-7xl mx-auto px-4 md:px-8 py-12 md:py-16">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10">
+
+        <!-- Brand & Tagline -->
+        <div class="flex flex-col gap-4">
+          <div class="flex items-center gap-3">
+            <span class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-gradient-to-br from-aurora-blue via-aurora-purple to-aurora-pink text-light-on-primary">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">chair</span>
+            </span>
+            <span class="font-display text-title-lg text-light-on-surface" data-design-text-token="title-lg">FORTUNE FURNITURE</span>
+          </div>
+          <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+            Comfort Meets Affordability. Modern, welcoming furniture crafted for Kenyan homes and offices.
+          </p>
+          <div class="flex items-center gap-3 pt-1">
+            <a href="#contact" aria-label="Instagram" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface-container text-light-on-surface hover:bg-light-primary hover:text-light-on-primary transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">photo_camera</span>
+            </a>
+            <a href="#contact" aria-label="Facebook" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface-container text-light-on-surface hover:bg-light-primary hover:text-light-on-primary transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">public</span>
+            </a>
+            <a href="#contact" aria-label="WhatsApp" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface-container text-light-on-surface hover:bg-light-primary hover:text-light-on-primary transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Shop Links -->
+        <div class="flex flex-col gap-3">
+          <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Shop Categories</h3>
+          <ul class="flex flex-col gap-2 font-body text-body-md text-light-on-surface-variant">
+            <li><a href="#categories" class="hover:text-light-primary transition-colors">Living Room Sofas</a></li>
+            <li><a href="#categories" class="hover:text-light-primary transition-colors">Bedroom &amp; Beds</a></li>
+            <li><a href="#categories" class="hover:text-light-primary transition-colors">Dining Tables &amp; Sets</a></li>
+            <li><a href="#new-arrivals" class="hover:text-light-primary transition-colors">Home Office Desks</a></li>
+            <li><a href="#special-offers" class="hover:text-light-primary transition-colors">Special Offers</a></li>
+          </ul>
+        </div>
+
+        <!-- Customer Care -->
+        <div class="flex flex-col gap-3">
+          <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Customer Care</h3>
+          <ul class="flex flex-col gap-2 font-body text-body-md text-light-on-surface-variant">
+            <li><a href="#why-fortune" class="hover:text-light-primary transition-colors">Nairobi &amp; Countrywide Delivery</a></li>
+            <li><a href="#why-fortune" class="hover:text-light-primary transition-colors">M-Pesa &amp; Installment Plans</a></li>
+            <li><a href="#why-fortune" class="hover:text-light-primary transition-colors">2-Year Structural Warranty</a></li>
+            <li><a href="#why-fortune" class="hover:text-light-primary transition-colors">Care &amp; Timber Guide</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact Information -->
+        <div class="flex flex-col gap-3">
+          <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Visit &amp; Contact</h3>
+          <ul class="flex flex-col gap-2.5 font-body text-body-md text-light-on-surface-variant">
+            <li class="flex items-start gap-2">
+              <span class="material-symbols-outlined text-light-primary text-title-md mt-0.5" aria-hidden="true">location_on</span>
+              <span>Ngong Road Showroom, Prestige Plaza Wing B, Nairobi</span>
+            </li>
+            <li class="flex items-center gap-2">
+              <span class="material-symbols-outlined text-light-primary text-title-md" aria-hidden="true">call</span>
+              <span class="tabular-nums">+254 712 345 678</span>
+            </li>
+            <li class="flex items-center gap-2">
+              <span class="material-symbols-outlined text-light-primary text-title-md" aria-hidden="true">mail</span>
+              <span>hello@fortunefurniture.co.ke</span>
+            </li>
+            <li class="flex items-center gap-2">
+              <span class="material-symbols-outlined text-light-primary text-title-md" aria-hidden="true">schedule</span>
+              <span>Mon–Sat: 8:30 AM – 6:30 PM</span>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="mt-10 pt-6 border-t border-light-outline-variant/40 flex flex-col sm:flex-row items-center justify-between gap-4 font-body text-body-sm text-light-on-surface-variant">
+        <p>© 2026 Fortune Furniture Kenya. All prices in KSh (VAT inclusive).</p>
+        <p>Crafted for Kenyan Homes • M-Pesa Till 542190</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactive Cart Toast -->
+  <div id="cart-toast" role="status" aria-live="polite" class="hidden fixed bottom-6 right-6 z-50 rounded-full bg-light-inverse-surface text-light-inverse-on-surface px-5 py-3 shadow-2xl flex items-center gap-3">
+    <span class="material-symbols-outlined text-aurora-cyan" aria-hidden="true">check_circle</span>
+    <span id="cart-toast-text" class="font-label text-label-lg">Added to cart</span>
+  </div>
+
+  <script>
+    (function () {
+      var cartCountEl = document.getElementById('cart-count');
+      var toastEl = document.getElementById('cart-toast');
+      var toastTextEl = document.getElementById('cart-toast-text');
+      var count = 2;
+      var toastTimer = null;
+
+      document.querySelectorAll('[data-add-to-cart]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          count += 1;
+          if (cartCountEl) cartCountEl.textContent = String(count);
+          var itemName = btn.getAttribute('data-add-to-cart') || 'Item';
+          if (toastTextEl && toastEl) {
+            toastTextEl.textContent = itemName + ' added to cart';
+            toastEl.classList.remove('hidden');
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(function () {
+              toastEl.classList.add('hidden');
+            }, 2600);
+          }
+        });
+      });
+
+      var mobileBtn = document.getElementById('mobile-menu-btn');
+      var mobileMenu = document.getElementById('mobile-menu');
+      if (mobileBtn && mobileMenu) {
+        mobileBtn.addEventListener('click', function () {
+          var isHidden = mobileMenu.classList.toggle('hidden');
+          mobileBtn.setAttribute('aria-expanded', String(!isHidden));
+        });
+      }
+
+      var newsletterForm = document.getElementById('newsletter-form');
+      var newsletterFeedback = document.getElementById('newsletter-feedback');
+      if (newsletterForm && newsletterFeedback) {
+        newsletterForm.addEventListener('submit', function (e) {
+          e.preventDefault();
+          newsletterFeedback.textContent = 'Asante! Check your inbox for your KSh 2,500 welcome voucher.';
+          newsletterFeedback.classList.remove('hidden');
+          newsletterForm.reset();
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>
